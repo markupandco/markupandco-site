@@ -4,7 +4,7 @@
 <title>Markup &amp; Co. | Pricing Calculators and Trackers for Google Sheets &amp; Excel</title>
 <meta name="description" content="Google Sheets and Excel templates that do the math: pricing calculators for makers, a reseller profit tracker, service-business kits, a small-shop inventory tracker, and freelancer, tax and mileage tools.">
 <link rel="canonical" href="https://markupandco.com/">
-<link rel="alternate" hreflang="en" href="https://markupandco.com/"><link rel="alternate" hreflang="es" href="https://markupandco.com/es/">
+<link rel="alternate" hreflang="en" href="https://markupandco.com/"><link rel="alternate" hreflang="es" href="https://markupandco.com/es/"><link rel="alternate" hreflang="x-default" href="https://markupandco.com/">
 <meta property="og:title" content="Markup &amp; Co. | Spreadsheets that do the math for you">
 <meta property="og:description" content="Pricing calculators for makers, a reseller profit tracker, and self-employed tax and mileage tools for Google Sheets and Excel.">
 <meta property="og:image" content="https://markupandco.com/assets/img/pricing-1.jpg">
@@ -72,8 +72,21 @@ dialog form{position:absolute;top:8px;right:8px}
 dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;width:36px;height:36px;font-size:20px;cursor:pointer}
 @media (max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}nav{display:none}}
 @media (max-width:640px){.grid,.steps,.what ul{grid-template-columns:1fr}.hero{padding:48px 0 36px}.what{padding:26px 20px}}
-</style>
+/*ed*/.edbar{background:var(--navy);color:#fff;font-size:13px}
+.edbar .wrap{display:flex;gap:6px 14px;align-items:center;flex-wrap:wrap;padding-top:7px;padding-bottom:7px}
+.edbar span.lab{opacity:.75}
+.edbar a{color:#fff;text-decoration:none;padding:2px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.35);white-space:nowrap}
+.edbar a[aria-current]{background:#fff;color:var(--navy);font-weight:700;border-color:#fff}
+.also{font-size:12.5px;color:var(--muted);margin:2px 0 8px}
+.also a{color:var(--teal);font-weight:700;text-decoration:none;white-space:nowrap}
+.also a:hover{text-decoration:underline}
+.langtip{display:none;background:#FFF6D6;border-bottom:1px solid var(--line);font-size:14px}
+.langtip .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;padding-top:9px;padding-bottom:9px}
+.langtip a{color:var(--navy);font-weight:700}
+.langtip button{background:none;border:0;font-size:20px;line-height:1;cursor:pointer;color:var(--muted)}/*/ed*/</style>
 </head><body>
+
+<!--edbar--><div class="edbar"><div class="wrap"><span class="lab">Edition:</span><a href="/" hreflang="en" lang="en" aria-current="page">US · English</a><a href="/es/" hreflang="es" lang="es">EE. UU. · Español</a></div></div><!--/edbar--><!--langtip--><div class="langtip" id="langtip" role="region" aria-label="Language"><div class="wrap"><span id="langtip-t"></span><button type="button" id="langtip-x" aria-label="Close">×</button></div></div><script>(function(){try{if(localStorage.getItem("mc-langtip"))return}catch(e){}var O=[{l:"es",t:"¿Prefiere español? Todas nuestras plantillas tienen versión completa en español.",a:"Ver en español",h:"/es/"}],L=(navigator.languages||[navigator.language||""]).map(function(x){return(x||"").toLowerCase().slice(0,2)});if(L[0]==="en")return;var o=null;for(var i=0;i<L.length&&!o;i++){for(var j=0;j<O.length;j++){if(O[j].l===L[i]){o=O[j];break}}}if(!o)return;var b=document.getElementById("langtip");document.getElementById("langtip-t").innerHTML=o.t+' <a lang="'+o.l+'" href="'+o.h+'">'+o.a+' →</a>';b.setAttribute("lang",o.l);b.style.display="block";document.getElementById("langtip-x").onclick=function(){b.style.display="none";try{localStorage.setItem("mc-langtip","1")}catch(e){}}})();</script><!--/langtip-->
 <header><div class="wrap">
   <a class="logo" href="/">Markup <span>&amp;</span> Co.</a>
   <nav aria-label="Sections"><a href="#pricing">Pricing calculators</a><a href="#reseller">Reseller tools</a><a href="#services">Service businesses</a><a href="#tax">Taxes &amp; mileage</a><a href="#calculators">Free calculators</a><a href="/es/" hreflang="es" lang="es">Español</a></nav>
@@ -94,7 +107,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 <section class="sec" id="pricing"><div class="wrap"><h2>Pricing calculators</h2><p class="secsub">For makers who sell on Etsy, at markets and by custom order. Each one counts materials, your time, machine or oven costs, overhead and the fees of every channel you sell on.</p><div class="grid"><article class="card" id="pricing">
   <div class="media-wrap"><video class="media" src="assets/video/pricing.mp4" poster="assets/img/pricing-card.jpg" muted loop playsinline preload="none" aria-label="14-second preview of the Handmade Pricing Calculator with sample data"></video><span class="tag">Video</span></div>
   <div class="body">
-    <h3>Handmade Pricing Calculator</h3>
+    <h3>Handmade Pricing Calculator</h3><!--also--><p class="also">Also in: <a href="/es/#handmade" hreflang="es" lang="es">Español</a></p><!--/also-->
     <p class="blurb">Find the lowest price that covers your materials, your time, overhead and every Etsy fee, and still pays you.</p>
     <ul><li>Etsy&#x27;s published fees built in, including Offsite Ads</li><li>8 sales channels compared side by side</li><li>Materials library, costed recipes and break-even goals</li></ul>
     <div class="thumbs"><button class="thumb" data-full="assets/img/pricing-1.jpg" aria-label="Open screenshot 1 of the Handmade Pricing Calculator"><img src="assets/img/pricing-1.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/pricing-2.jpg" aria-label="Open screenshot 2 of the Handmade Pricing Calculator"><img src="assets/img/pricing-2.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/pricing-3.jpg" aria-label="Open screenshot 3 of the Handmade Pricing Calculator"><img src="assets/img/pricing-3.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/pricing-4.jpg" aria-label="Open screenshot 4 of the Handmade Pricing Calculator"><img src="assets/img/pricing-4.jpg" alt="" loading="lazy" width="1000" height="1000"></button></div>
@@ -103,7 +116,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 </article><article class="card" id="bakery">
   <div class="media-wrap"><img class="media" src="assets/img/bakery-card.jpg" alt="Bakery &amp; Cookie Pricing Calculator preview with sample data" loading="lazy" width="600" height="600"></div>
   <div class="body">
-    <h3>Bakery &amp; Cookie Pricing Calculator</h3>
+    <h3>Bakery &amp; Cookie Pricing Calculator</h3><!--also--><p class="also">Also in: <a href="/es/#bakery" hreflang="es" lang="es">Español</a></p><!--/also-->
     <p class="blurb">Price every cookie, dozen and custom order so it covers ingredients, your time, your oven and payment-app fees.</p>
     <ul><li>Cost per cookie and per dozen from one batch</li><li>Custom-order quotes from 1 to 100</li><li>Venmo, Square, PayPal, Etsy and Shopify fees</li></ul>
     <div class="thumbs"><button class="thumb" data-full="assets/img/bakery-1.jpg" aria-label="Open screenshot 1 of the Bakery &amp; Cookie Pricing Calculator"><img src="assets/img/bakery-1.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/bakery-2.jpg" aria-label="Open screenshot 2 of the Bakery &amp; Cookie Pricing Calculator"><img src="assets/img/bakery-2.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/bakery-3.jpg" aria-label="Open screenshot 3 of the Bakery &amp; Cookie Pricing Calculator"><img src="assets/img/bakery-3.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/bakery-4.jpg" aria-label="Open screenshot 4 of the Bakery &amp; Cookie Pricing Calculator"><img src="assets/img/bakery-4.jpg" alt="" loading="lazy" width="1000" height="1000"></button></div>
@@ -112,7 +125,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 </article><article class="card" id="laser">
   <div class="media-wrap"><img class="media" src="assets/img/laser-card.jpg" alt="Laser Engraving Pricing Calculator preview with sample data" loading="lazy" width="600" height="600"></div>
   <div class="body">
-    <h3>Laser Engraving Pricing Calculator</h3>
+    <h3>Laser Engraving Pricing Calculator</h3><!--also--><p class="also">Also in: <a href="/es/#laser" hreflang="es" lang="es">Español</a></p><!--/also-->
     <p class="blurb">Price ornaments, signs, tumblers and bulk orders with material, laser time, setup and scrap all counted.</p>
     <ul><li>Laser cost per hour from price, life, watts and upkeep</li><li>Sheet goods costed by the square inch</li><li>Bulk quotes from 1 to 250</li></ul>
     <div class="thumbs"><button class="thumb" data-full="assets/img/laser-1.jpg" aria-label="Open screenshot 1 of the Laser Engraving Pricing Calculator"><img src="assets/img/laser-1.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/laser-2.jpg" aria-label="Open screenshot 2 of the Laser Engraving Pricing Calculator"><img src="assets/img/laser-2.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/laser-3.jpg" aria-label="Open screenshot 3 of the Laser Engraving Pricing Calculator"><img src="assets/img/laser-3.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/laser-4.jpg" aria-label="Open screenshot 4 of the Laser Engraving Pricing Calculator"><img src="assets/img/laser-4.jpg" alt="" loading="lazy" width="1000" height="1000"></button></div>
@@ -121,7 +134,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 </article><article class="card" id="apparel">
   <div class="media-wrap"><img class="media" src="assets/img/apparel-card.jpg" alt="Custom Apparel Pricing Calculator preview with sample data" loading="lazy" width="600" height="600"></div>
   <div class="body">
-    <h3>Custom Apparel Pricing Calculator</h3>
+    <h3>Custom Apparel Pricing Calculator</h3><!--also--><p class="also">Also in: <a href="/es/#apparel" hreflang="es" lang="es">Español</a></p><!--/also-->
     <p class="blurb">Price tees, hoodies, tumblers and team orders with blanks, transfers, press time, design setup and misprints counted.</p>
     <ul><li>DTF and HTV costed by the square inch</li><li>Heat press, printer and Cricut cost per hour</li><li>Team-order quotes from 1 to 144</li></ul>
     <div class="thumbs"><button class="thumb" data-full="assets/img/apparel-1.jpg" aria-label="Open screenshot 1 of the Custom Apparel Pricing Calculator"><img src="assets/img/apparel-1.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/apparel-2.jpg" aria-label="Open screenshot 2 of the Custom Apparel Pricing Calculator"><img src="assets/img/apparel-2.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/apparel-3.jpg" aria-label="Open screenshot 3 of the Custom Apparel Pricing Calculator"><img src="assets/img/apparel-3.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/apparel-4.jpg" aria-label="Open screenshot 4 of the Custom Apparel Pricing Calculator"><img src="assets/img/apparel-4.jpg" alt="" loading="lazy" width="1000" height="1000"></button></div>
@@ -130,7 +143,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 </article><article class="card" id="embroidery">
   <div class="media-wrap"><img class="media" src="assets/img/embroidery-card.jpg" alt="Embroidery Pricing Calculator preview with sample data" loading="lazy" width="600" height="600"></div>
   <div class="body">
-    <h3>Embroidery Pricing Calculator</h3>
+    <h3>Embroidery Pricing Calculator</h3><!--also--><p class="also">Also in: <a href="/es/#embroidery" hreflang="es" lang="es">Español</a></p><!--/also-->
     <p class="blurb">Price machine embroidery with blanks, thread by the 1,000 stitches, backing, machine time, hooping and digitizing counted.</p>
     <ul><li>Stitch count to machine minutes per item</li><li>Price per 1,000 stitches check</li><li>Team-order quotes from 1 to 144</li></ul>
     <div class="thumbs"><button class="thumb" data-full="assets/img/embroidery-1.jpg" aria-label="Open screenshot 1 of the Embroidery Pricing Calculator"><img src="assets/img/embroidery-1.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/embroidery-2.jpg" aria-label="Open screenshot 2 of the Embroidery Pricing Calculator"><img src="assets/img/embroidery-2.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/embroidery-3.jpg" aria-label="Open screenshot 3 of the Embroidery Pricing Calculator"><img src="assets/img/embroidery-3.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/embroidery-4.jpg" aria-label="Open screenshot 4 of the Embroidery Pricing Calculator"><img src="assets/img/embroidery-4.jpg" alt="" loading="lazy" width="1000" height="1000"></button></div>
@@ -139,7 +152,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 </article><article class="card" id="print3d">
   <div class="media-wrap"><img class="media" src="assets/img/print3d-card.jpg" alt="3D Printing Pricing Calculator preview with sample data" loading="lazy" width="600" height="600"></div>
   <div class="body">
-    <h3>3D Printing Pricing Calculator</h3>
+    <h3>3D Printing Pricing Calculator</h3><!--also--><p class="also">Also in: <a href="/es/#print3d" hreflang="es" lang="es">Español</a></p><!--/also-->
     <p class="blurb">Price prints from your slicer&#x27;s grams and hours, with printer time, failed prints and post-processing counted.</p>
     <ul><li>Filament by the gram, resin by the ml</li><li>Printer cost per hour and a failed-print %</li><li>Bulk quotes from 1 to 250</li></ul>
     <div class="thumbs"><button class="thumb" data-full="assets/img/print3d-1.jpg" aria-label="Open screenshot 1 of the 3D Printing Pricing Calculator"><img src="assets/img/print3d-1.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/print3d-2.jpg" aria-label="Open screenshot 2 of the 3D Printing Pricing Calculator"><img src="assets/img/print3d-2.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/print3d-3.jpg" aria-label="Open screenshot 3 of the 3D Printing Pricing Calculator"><img src="assets/img/print3d-3.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/print3d-4.jpg" aria-label="Open screenshot 4 of the 3D Printing Pricing Calculator"><img src="assets/img/print3d-4.jpg" alt="" loading="lazy" width="1000" height="1000"></button></div>
@@ -148,7 +161,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 </article><article class="card" id="candle">
   <div class="media-wrap"><img class="media" src="assets/img/candle-card.jpg" alt="Candle &amp; Soap Pricing Calculator preview with sample data" loading="lazy" width="600" height="600"></div>
   <div class="body">
-    <h3>Candle &amp; Soap Pricing Calculator</h3>
+    <h3>Candle &amp; Soap Pricing Calculator</h3><!--also--><p class="also">Also in: <a href="/es/#candle" hreflang="es" lang="es">Español</a></p><!--/also-->
     <p class="blurb">Price candles, wax melts and soap by the batch, with wax, fragrance, vessels, your time and every fee counted.</p>
     <ul><li>Batch Calculator for wax and fragrance amounts</li><li>Cost per candle, tin, bar or clamshell</li><li>Wholesale and favor quotes from 1 to 200</li></ul>
     <div class="thumbs"><button class="thumb" data-full="assets/img/candle-1.jpg" aria-label="Open screenshot 1 of the Candle &amp; Soap Pricing Calculator"><img src="assets/img/candle-1.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/candle-2.jpg" aria-label="Open screenshot 2 of the Candle &amp; Soap Pricing Calculator"><img src="assets/img/candle-2.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/candle-3.jpg" aria-label="Open screenshot 3 of the Candle &amp; Soap Pricing Calculator"><img src="assets/img/candle-3.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/candle-4.jpg" aria-label="Open screenshot 4 of the Candle &amp; Soap Pricing Calculator"><img src="assets/img/candle-4.jpg" alt="" loading="lazy" width="1000" height="1000"></button></div>
@@ -157,7 +170,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 </article><article class="card" id="resin">
   <div class="media-wrap"><img class="media" src="assets/img/resin-card.jpg" alt="Resin Pricing Calculator preview with sample data" loading="lazy" width="600" height="600"></div>
   <div class="body">
-    <h3>Resin Pricing Calculator</h3>
+    <h3>Resin Pricing Calculator</h3><!--also--><p class="also">Also in: <a href="/es/#resin" hreflang="es" lang="es">Español</a></p><!--/also-->
     <p class="blurb">Price coasters, trays, keychains and custom orders by the pour, with resin, molds, pigments, your time and every fee counted.</p>
     <ul><li>Resin Mix Calculator for Part A and Part B</li><li>Cost per coaster, tray, keychain or ring dish</li><li>Custom and bulk quotes from 1 to 200</li></ul>
     <div class="thumbs"><button class="thumb" data-full="assets/img/resin-1.jpg" aria-label="Open screenshot 1 of the Resin Pricing Calculator"><img src="assets/img/resin-1.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/resin-2.jpg" aria-label="Open screenshot 2 of the Resin Pricing Calculator"><img src="assets/img/resin-2.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/resin-3.jpg" aria-label="Open screenshot 3 of the Resin Pricing Calculator"><img src="assets/img/resin-3.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/resin-4.jpg" aria-label="Open screenshot 4 of the Resin Pricing Calculator"><img src="assets/img/resin-4.jpg" alt="" loading="lazy" width="1000" height="1000"></button></div>
@@ -166,7 +179,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 </article><article class="card" id="jewelry">
   <div class="media-wrap"><img class="media" src="assets/img/jewelry-card.jpg" alt="Jewelry Pricing Calculator preview with sample data" loading="lazy" width="600" height="600"></div>
   <div class="body">
-    <h3>Jewelry Pricing Calculator</h3>
+    <h3>Jewelry Pricing Calculator</h3><!--also--><p class="also">Also in: <a href="/es/#jewelry" hreflang="es" lang="es">Español</a></p><!--/also-->
     <p class="blurb">Price rings, earrings, necklaces and bracelets with metal by the inch, findings, stones, your bench time and every fee counted.</p>
     <ul><li>Ring &amp; Wire Sizer: blank length from ring size and gauge</li><li>Wire and chain by the inch, findings by the pair</li><li>8 sales channels side by side</li></ul>
     <div class="thumbs"><button class="thumb" data-full="assets/img/jewelry-1.jpg" aria-label="Open screenshot 1 of the Jewelry Pricing Calculator"><img src="assets/img/jewelry-1.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/jewelry-2.jpg" aria-label="Open screenshot 2 of the Jewelry Pricing Calculator"><img src="assets/img/jewelry-2.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/jewelry-3.jpg" aria-label="Open screenshot 3 of the Jewelry Pricing Calculator"><img src="assets/img/jewelry-3.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/jewelry-4.jpg" aria-label="Open screenshot 4 of the Jewelry Pricing Calculator"><img src="assets/img/jewelry-4.jpg" alt="" loading="lazy" width="1000" height="1000"></button></div>
@@ -175,7 +188,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 </article><article class="card" id="inventory">
   <div class="media-wrap"><img class="media" src="assets/img/inventory-card.jpg" alt="Small Shop Inventory and Materials Tracker preview with sample data" loading="lazy" width="600" height="600"></div>
   <div class="body">
-    <h3>Small Shop Inventory &amp; Materials Tracker</h3>
+    <h3>Small Shop Inventory &amp; Materials Tracker</h3><!--also--><p class="also">Also in: <a href="/es/#inventory" hreflang="es" lang="es">Español</a></p><!--/also-->
     <p class="blurb">Supplies at average cost, recipes that cost every product, finished stock, and cost of goods sold ready for Schedule C.</p>
     <ul><li>Materials, purchases and reorder alerts</li><li>Recipes, make log and finished stock</li><li>Sales with channel fees and Part III cost of goods</li></ul>
     <div class="thumbs"><button class="thumb" data-full="assets/img/inventory-1.jpg" aria-label="Open screenshot 1 of the Small Shop Inventory &amp; Materials Tracker"><img src="assets/img/inventory-1.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/inventory-2.jpg" aria-label="Open screenshot 2 of the Small Shop Inventory &amp; Materials Tracker"><img src="assets/img/inventory-2.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/inventory-3.jpg" aria-label="Open screenshot 3 of the Small Shop Inventory &amp; Materials Tracker"><img src="assets/img/inventory-3.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/inventory-4.jpg" aria-label="Open screenshot 4 of the Small Shop Inventory &amp; Materials Tracker"><img src="assets/img/inventory-4.jpg" alt="" loading="lazy" width="1000" height="1000"></button></div>
@@ -184,7 +197,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 </article><article class="card" id="bundle">
   <div class="media-wrap"><img class="media" src="assets/img/bundle-card.jpg" alt="Maker Pricing Bundle: six pricing calculators, $39.99" loading="lazy" width="600" height="600"></div>
   <div class="body">
-    <h3>Maker Pricing Bundle</h3>
+    <h3>Maker Pricing Bundle</h3><!--also--><p class="also">Also in: <a href="/es/#maker" hreflang="es" lang="es">Español</a></p><!--/also-->
     <p class="blurb">Six of the calculators above in one download, for 41% less than buying them one at a time.</p>
     <ul><li>Handmade, Bakery, Laser, Apparel, 3D Printing, Candle &amp; Soap</li><li>The same files as the single calculators</li><li>$67.94 bought separately</li></ul>
     <div class="buy"><span class="price">$39.99</span><span class="btns"><a class="btn" href="https://payhip.com/b/CmPyZ" target="_blank" rel="noopener">Buy direct</a><a class="btn ghost small" href="https://www.etsy.com/listing/4633395916" target="_blank" rel="noopener">Etsy</a></span></div>
@@ -192,7 +205,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 </article></div></div></section><section class="sec" id="reseller"><div class="wrap"><h2>Reseller tools</h2><p class="secsub">For flippers who source at thrift stores, estate sales and online, and sell across marketplaces.</p><div class="grid"><article class="card" id="reseller">
   <div class="media-wrap"><video class="media" src="assets/video/reseller.mp4" poster="assets/img/reseller-card.jpg" muted loop playsinline preload="none" aria-label="14-second preview of the Reseller Inventory &amp; Profit Tracker with sample data"></video><span class="tag">Video</span></div>
   <div class="body">
-    <h3>Reseller Inventory &amp; Profit Tracker</h3>
+    <h3>Reseller Inventory &amp; Profit Tracker</h3><!--also--><p class="also">Also in: <a href="/es/#reseller" hreflang="es" lang="es">Español</a></p><!--/also-->
     <p class="blurb">Know your real profit on every item you flip, after platform fees, shipping and what you paid for it.</p>
     <ul><li>2026 fee rules for eBay, Poshmark, Mercari, Depop, Whatnot, Facebook and Etsy</li><li>Inventory by SKU and bin, with stale-stock alerts and cycle counts</li><li>Dashboard by month and platform, plus a tax-year summary</li><li>New: Live Shows tab for Whatnot, with profit per show and per hour</li></ul>
     <div class="thumbs"><button class="thumb" data-full="assets/img/reseller-1.jpg" aria-label="Open screenshot 1 of the Reseller Inventory &amp; Profit Tracker"><img src="assets/img/reseller-1.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/reseller-2.jpg" aria-label="Open screenshot 2 of the Reseller Inventory &amp; Profit Tracker"><img src="assets/img/reseller-2.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/reseller-3.jpg" aria-label="Open screenshot 3 of the Reseller Inventory &amp; Profit Tracker"><img src="assets/img/reseller-3.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/reseller-5.jpg" aria-label="Open screenshot 4 of the Reseller Inventory &amp; Profit Tracker"><img src="assets/img/reseller-5.jpg" alt="" loading="lazy" width="1000" height="1000"></button></div>
@@ -201,7 +214,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 </article><article class="card" id="starter">
   <div class="media-wrap"><img class="media" src="assets/img/starter-card.jpg" alt="Seller Starter Bundle: Reseller Tracker, Handmade Pricing Calculator and IRS Mileage Log, $24.99" loading="lazy" width="600" height="600"></div>
   <div class="body">
-    <h3>Seller Starter Bundle</h3>
+    <h3>Seller Starter Bundle</h3><!--also--><p class="also">Also in: <a href="/es/#starter" hreflang="es" lang="es">Español</a></p><!--/also-->
     <p class="blurb">The Reseller Tracker, the Handmade Pricing Calculator and the IRS Mileage Log in one download, for 22% less.</p>
     <ul><li>Price what you make, track what you flip, log every mile</li><li>The same files as the single products</li><li>$31.97 bought separately</li></ul>
     <div class="buy"><span class="price">$24.99</span><span class="btns"><a class="btn" href="https://payhip.com/b/DPcks" target="_blank" rel="noopener">Buy direct</a><a class="btn ghost small" href="https://www.etsy.com/listing/4633452680" target="_blank" rel="noopener">Etsy</a></span></div>
@@ -209,7 +222,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 </article><article class="card" id="taxkit">
   <div class="media-wrap"><img class="media" src="assets/img/taxkit-card.jpg" alt="Reseller Tax-Year Kit: Reseller Tracker, Self-Employed Tax Tracker and IRS Mileage Log, $29.99" loading="lazy" width="600" height="600"></div>
   <div class="body">
-    <h3>Reseller Tax-Year Kit</h3>
+    <h3>Reseller Tax-Year Kit</h3><!--also--><p class="also">Also in: <a href="/es/#taxkit" hreflang="es" lang="es">Español</a></p><!--/also-->
     <p class="blurb">The Reseller Tracker, the Self-Employed Tax Tracker and the IRS Mileage Log in one download, for 23% less.</p>
     <ul><li>Profit, quarterly tax set-asides and every business mile</li><li>The same files as the single products</li><li>$38.97 bought separately</li></ul>
     <div class="buy"><span class="price">$29.99</span><span class="btns"><a class="btn" href="https://payhip.com/b/97hpq" target="_blank" rel="noopener">Buy direct</a><a class="btn ghost small" href="https://www.etsy.com/listing/4633465720" target="_blank" rel="noopener">Etsy</a></span></div>
@@ -217,7 +230,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 </article></div></div></section><section class="sec" id="services"><div class="wrap"><h2>Service businesses</h2><p class="secsub">For lawn care, cleaning, vending, home daycare and trucking businesses, plus club treasurers: price the work, track the money, and see what you really earn.</p><div class="grid"><article class="card" id="lawn">
   <div class="media-wrap"><img class="media" src="assets/img/lawn-card.jpg" alt="Lawn Care Business Kit preview with sample data" loading="lazy" width="600" height="600"></div>
   <div class="body">
-    <h3>Lawn Care &amp; Pressure Washing Business Kit</h3>
+    <h3>Lawn Care &amp; Pressure Washing Business Kit</h3><!--also--><p class="also">Also in: <a href="/es/#lawn" hreflang="es" lang="es">Español</a></p><!--/also-->
     <p class="blurb">Quote lawns by the square foot, track every job and who still owes you, and see your real profit and mileage deduction.</p>
     <ul><li>Quotes with crew, drive time and your target hourly rate</li><li>Lawn area calculator and pressure washing by the sq ft</li><li>Jobs, unpaid invoices, dashboard and tax summary</li></ul>
     <div class="thumbs"><button class="thumb" data-full="assets/img/lawn-1.jpg" aria-label="Open screenshot 1 of the Lawn Care &amp; Pressure Washing Business Kit"><img src="assets/img/lawn-1.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/lawn-2.jpg" aria-label="Open screenshot 2 of the Lawn Care &amp; Pressure Washing Business Kit"><img src="assets/img/lawn-2.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/lawn-3.jpg" aria-label="Open screenshot 3 of the Lawn Care &amp; Pressure Washing Business Kit"><img src="assets/img/lawn-3.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/lawn-4.jpg" aria-label="Open screenshot 4 of the Lawn Care &amp; Pressure Washing Business Kit"><img src="assets/img/lawn-4.jpg" alt="" loading="lazy" width="1000" height="1000"></button></div>
@@ -226,7 +239,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 </article><article class="card" id="clean">
   <div class="media-wrap"><img class="media" src="assets/img/clean-card.jpg" alt="Cleaning Business Quote and Income Tracker preview with sample data" loading="lazy" width="600" height="600"></div>
   <div class="body">
-    <h3>Cleaning Business Quote &amp; Income Tracker</h3>
+    <h3>Cleaning Business Quote &amp; Income Tracker</h3><!--also--><p class="also">Also in: <a href="/es/#clean" hreflang="es" lang="es">Español</a></p><!--/also-->
     <p class="blurb">Quote homes by size and add-ons, track every clean and who still owes you, and see what you really earn per hour.</p>
     <ul><li>Standard, deep and move-out quotes with add-ons</li><li>Home time estimator and team helper pay</li><li>Clients, unpaid cleans, dashboard and tax summary</li></ul>
     <div class="thumbs"><button class="thumb" data-full="assets/img/clean-1.jpg" aria-label="Open screenshot 1 of the Cleaning Business Quote &amp; Income Tracker"><img src="assets/img/clean-1.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/clean-2.jpg" aria-label="Open screenshot 2 of the Cleaning Business Quote &amp; Income Tracker"><img src="assets/img/clean-2.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/clean-3.jpg" aria-label="Open screenshot 3 of the Cleaning Business Quote &amp; Income Tracker"><img src="assets/img/clean-3.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/clean-4.jpg" aria-label="Open screenshot 4 of the Cleaning Business Quote &amp; Income Tracker"><img src="assets/img/clean-4.jpg" alt="" loading="lazy" width="1000" height="1000"></button></div>
@@ -235,7 +248,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 </article><article class="card" id="vending">
   <div class="media-wrap"><img class="media" src="assets/img/vending-card.jpg" alt="Vending Machine Route Tracker preview with sample data" loading="lazy" width="600" height="600"></div>
   <div class="body">
-    <h3>Vending Machine Route Tracker</h3>
+    <h3>Vending Machine Route Tracker</h3><!--also--><p class="also">Also in: <a href="/es/#vending" hreflang="es" lang="es">Español</a></p><!--/also-->
     <p class="blurb">Rank every machine by real profit after product, card fees, host commission and mileage, and size up a new spot before you place a machine.</p>
     <ul><li>Profit per machine, payback and days since visit</li><li>Restock log, storage counts and reorder alerts</li><li>Location Scout: payback and break-even sales</li></ul>
     <div class="thumbs"><button class="thumb" data-full="assets/img/vending-1.jpg" aria-label="Open screenshot 1 of the Vending Machine Route Tracker"><img src="assets/img/vending-1.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/vending-2.jpg" aria-label="Open screenshot 2 of the Vending Machine Route Tracker"><img src="assets/img/vending-2.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/vending-3.jpg" aria-label="Open screenshot 3 of the Vending Machine Route Tracker"><img src="assets/img/vending-3.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/vending-4.jpg" aria-label="Open screenshot 4 of the Vending Machine Route Tracker"><img src="assets/img/vending-4.jpg" alt="" loading="lazy" width="1000" height="1000"></button></div>
@@ -244,7 +257,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 </article><article class="card" id="daycare">
   <div class="media-wrap"><img class="media" src="assets/img/daycare-card.jpg" alt="Home Daycare Business Tracker preview with sample data" loading="lazy" width="600" height="600"></div>
   <div class="body">
-    <h3>Home Daycare Business Tracker</h3>
+    <h3>Home Daycare Business Tracker</h3><!--also--><p class="also">Also in: <a href="/es/#daycare" hreflang="es" lang="es">Español</a></p><!--/also-->
     <p class="blurb">Track families, payments, attendance and meals, with the IRS standard meal rate and your time-space % worked out.</p>
     <ul><li>IRS meal and snack rates, 2025–2027</li><li>Time-space % for home costs (Form 8829)</li><li>Year-end receipts for parents</li></ul>
     <div class="thumbs"><button class="thumb" data-full="assets/img/daycare-1.jpg" aria-label="Open screenshot 1 of the Home Daycare Business Tracker"><img src="assets/img/daycare-1.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/daycare-2.jpg" aria-label="Open screenshot 2 of the Home Daycare Business Tracker"><img src="assets/img/daycare-2.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/daycare-3.jpg" aria-label="Open screenshot 3 of the Home Daycare Business Tracker"><img src="assets/img/daycare-3.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/daycare-4.jpg" aria-label="Open screenshot 4 of the Home Daycare Business Tracker"><img src="assets/img/daycare-4.jpg" alt="" loading="lazy" width="1000" height="1000"></button></div>
@@ -253,7 +266,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 </article><article class="card" id="trucker">
   <div class="media-wrap"><img class="media" src="assets/img/trucker-card.jpg" alt="Owner-Operator Trucking Tracker preview with sample data" loading="lazy" width="600" height="600"></div>
   <div class="body">
-    <h3>Owner-Operator Trucking Tracker</h3>
+    <h3>Owner-Operator Trucking Tracker</h3><!--also--><p class="also">Also in: <a href="/es/#trucker" hreflang="es" lang="es">Español</a></p><!--/also-->
     <p class="blurb">See profit per load and per mile, prepare your IFTA quarter, and log per diem at the 80% rule.</p>
     <ul><li>Rate per loaded mile and broker ranking</li><li>IFTA worksheet: miles and gallons by state</li><li>Cost per mile and the rate you need</li></ul>
     <div class="thumbs"><button class="thumb" data-full="assets/img/trucker-1.jpg" aria-label="Open screenshot 1 of the Owner-Operator Trucking Tracker"><img src="assets/img/trucker-1.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/trucker-2.jpg" aria-label="Open screenshot 2 of the Owner-Operator Trucking Tracker"><img src="assets/img/trucker-2.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/trucker-3.jpg" aria-label="Open screenshot 3 of the Owner-Operator Trucking Tracker"><img src="assets/img/trucker-3.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/trucker-4.jpg" aria-label="Open screenshot 4 of the Owner-Operator Trucking Tracker"><img src="assets/img/trucker-4.jpg" alt="" loading="lazy" width="1000" height="1000"></button></div>
@@ -262,7 +275,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 </article><article class="card" id="booster">
   <div class="media-wrap"><img class="media" src="assets/img/booster-card.jpg" alt="Booster Club Treasurer Kit preview with sample data" loading="lazy" width="600" height="600"></div>
   <div class="body">
-    <h3>Booster Club Treasurer Kit</h3>
+    <h3>Booster Club Treasurer Kit</h3><!--also--><p class="also">Also in: <a href="/es/#booster" hreflang="es" lang="es">Español</a></p><!--/also-->
     <p class="blurb">Keep a booster club or PTO ledger, budget and fundraisers straight, and print a treasurer’s report for every meeting.</p>
     <ul><li>Budget vs actual for any fiscal year</li><li>Fundraiser profit and member dues</li><li>Bank reconciliation and cash count sheet</li></ul>
     <div class="thumbs"><button class="thumb" data-full="assets/img/booster-1.jpg" aria-label="Open screenshot 1 of the Booster Club Treasurer Kit"><img src="assets/img/booster-1.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/booster-2.jpg" aria-label="Open screenshot 2 of the Booster Club Treasurer Kit"><img src="assets/img/booster-2.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/booster-3.jpg" aria-label="Open screenshot 3 of the Booster Club Treasurer Kit"><img src="assets/img/booster-3.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/booster-4.jpg" aria-label="Open screenshot 4 of the Booster Club Treasurer Kit"><img src="assets/img/booster-4.jpg" alt="" loading="lazy" width="1000" height="1000"></button></div>
@@ -271,7 +284,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 </article></div></div></section><section class="sec" id="tax"><div class="wrap"><h2>Taxes & mileage</h2><p class="secsub">Organizers for freelancers, side hustlers and 1099 workers. Estimates for your records, not tax advice.</p><div class="grid"><article class="card" id="tax">
   <div class="media-wrap"><video class="media" src="assets/video/tax.mp4" poster="assets/img/tax-card.jpg" muted loop playsinline preload="none" aria-label="14-second preview of the Self-Employed Tax Tracker with sample data"></video><span class="tag">Video</span></div>
   <div class="body">
-    <h3>Self-Employed Tax Tracker</h3>
+    <h3>Self-Employed Tax Tracker</h3><!--also--><p class="also">Also in: <a href="/es/#tax" hreflang="es" lang="es">Español</a></p><!--/also-->
     <p class="blurb">Log income, expenses and mileage, and see an estimate of what to set aside each quarter and when it&#x27;s due.</p>
     <ul><li>Quarterly set-aside estimate and due dates</li><li>Year-end summary by common Schedule C line</li><li>Mileage, home office and 1099 tracking</li></ul>
     <div class="thumbs"><button class="thumb" data-full="assets/img/tax-1.jpg" aria-label="Open screenshot 1 of the Self-Employed Tax Tracker"><img src="assets/img/tax-1.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/tax-2.jpg" aria-label="Open screenshot 2 of the Self-Employed Tax Tracker"><img src="assets/img/tax-2.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/tax-3.jpg" aria-label="Open screenshot 3 of the Self-Employed Tax Tracker"><img src="assets/img/tax-3.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/tax-4.jpg" aria-label="Open screenshot 4 of the Self-Employed Tax Tracker"><img src="assets/img/tax-4.jpg" alt="" loading="lazy" width="1000" height="1000"></button></div>
@@ -280,7 +293,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 </article><article class="card" id="mileage">
   <div class="media-wrap"><img class="media" src="assets/img/mileage-card.jpg" alt="IRS Mileage Log preview with sample data" loading="lazy" width="600" height="600"></div>
   <div class="body">
-    <h3>IRS Mileage Log</h3>
+    <h3>IRS Mileage Log</h3><!--also--><p class="also">Also in: <a href="/es/#mileage" hreflang="es" lang="es">Español</a></p><!--/also-->
     <p class="blurb">Log business trips and the IRS standard mileage rate for each trip date is applied for you.</p>
     <ul><li>2026 rates by date, including the July 1 change</li><li>Saved places fill in the miles</li><li>Monthly totals and a dashboard for your records</li></ul>
     <div class="thumbs"><button class="thumb" data-full="assets/img/mileage-1.jpg" aria-label="Open screenshot 1 of the IRS Mileage Log"><img src="assets/img/mileage-1.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/mileage-2.jpg" aria-label="Open screenshot 2 of the IRS Mileage Log"><img src="assets/img/mileage-2.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/mileage-3.jpg" aria-label="Open screenshot 3 of the IRS Mileage Log"><img src="assets/img/mileage-3.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/mileage-4.jpg" aria-label="Open screenshot 4 of the IRS Mileage Log"><img src="assets/img/mileage-4.jpg" alt="" loading="lazy" width="1000" height="1000"></button></div>
@@ -289,7 +302,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 </article><article class="card" id="freelance">
   <div class="media-wrap"><img class="media" src="assets/img/freelance-card.jpg" alt="Freelancer Client, Project and Invoice Tracker preview with sample data" loading="lazy" width="600" height="600"></div>
   <div class="body">
-    <h3>Freelancer Client, Project &amp; Invoice Tracker</h3>
+    <h3>Freelancer Client, Project &amp; Invoice Tracker</h3><!--also--><p class="also">Also in: <a href="/es/#freelance" hreflang="es" lang="es">Español</a></p><!--/also-->
     <p class="blurb">Work out what to charge, quote projects to your hourly rate, and see who still owes you and which clients will send a 1099-NEC.</p>
     <ul><li>"What should I charge?" hourly rate calculator</li><li>Invoices, unpaid tracking and profit per hour</li><li>1099-NEC check, dashboard and tax summary</li></ul>
     <div class="thumbs"><button class="thumb" data-full="assets/img/freelance-1.jpg" aria-label="Open screenshot 1 of the Freelancer Client, Project &amp; Invoice Tracker"><img src="assets/img/freelance-1.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/freelance-2.jpg" aria-label="Open screenshot 2 of the Freelancer Client, Project &amp; Invoice Tracker"><img src="assets/img/freelance-2.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/freelance-3.jpg" aria-label="Open screenshot 3 of the Freelancer Client, Project &amp; Invoice Tracker"><img src="assets/img/freelance-3.jpg" alt="" loading="lazy" width="1000" height="1000"></button><button class="thumb" data-full="assets/img/freelance-4.jpg" aria-label="Open screenshot 4 of the Freelancer Client, Project &amp; Invoice Tracker"><img src="assets/img/freelance-4.jpg" alt="" loading="lazy" width="1000" height="1000"></button></div>
