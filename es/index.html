@@ -86,7 +86,6 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 .langtip button{background:none;border:0;font-size:20px;line-height:1;cursor:pointer;color:var(--muted)}/*/ed*/</style>
 </head><body>
 
-
 <!--edbar--><div class="edbar"><div class="wrap"><span class="lab">Edición:</span><a href="/" hreflang="en" lang="en">US · English</a><a href="/es/" hreflang="es" lang="es" aria-current="page">EE. UU. · Español</a><a href="/ca/" hreflang="en-CA" lang="en-CA">Canada · English</a><a href="/fr/" hreflang="fr-CA" lang="fr-CA">Canada · Français</a></div></div><!--/edbar-->
 <header><div class="wrap">
   <a class="logo" href="/es/">Markup <span>&amp;</span> Co.</a>
@@ -101,7 +100,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
   <div class="cta"><a class="btn" href="#g0">Ver las plantillas</a><a class="btn ghost" href="/" hreflang="en" lang="en">English version</a></div>
 </div></section>
 <section class="sec" id="g0"><div class="wrap"><h2>Calculadoras de precios para artesanos</h2><div class="grid"><article class="card" id="handmade">
-  <div class="media-wrap"><img class="media" src="/assets/img/es/handmade-es-card.jpg" alt="Vista previa de Calculadora de Precios para Productos Hechos a Mano con datos de ejemplo" loading="lazy" width="600" height="600"></div>
+  <div class="media-wrap"><video class="media" src="/assets/video/es/handmade-es.mp4" poster="/assets/img/es/handmade-es-card.jpg" muted loop playsinline preload="none" aria-label="Vista previa de 14 segundos de Calculadora de Precios para Productos Hechos a Mano con datos de ejemplo"></video><span class="tag">Video</span></div>
   <div class="body">
     <h3>Calculadora de Precios para Productos Hechos a Mano</h3><!--also--><p class="also">También en: <a href="/#pricing" hreflang="en" lang="en">inglés (EE. UU.)</a></p><!--/also-->
     <p class="blurb">Encuentre el precio más bajo que cubre cada costo y cada comisión y todavía le paga. Materiales, su tiempo, gastos generales, envío, comisiones de Etsy y su margen, calculados por usted.</p>
@@ -200,7 +199,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
     <div class="buy"><span class="price">$39.99</span><span class="btns"><a class="btn" href="https://payhip.com/b/FWjdq" target="_blank" rel="noopener">Comprar</a><a class="btn ghost small" href="https://www.etsy.com/listing/4633528111" target="_blank" rel="noopener">Etsy</a></span></div>
   </div>
 </article></div></div></section><section class="sec" id="g1"><div class="wrap"><h2>Para revendedores</h2><div class="grid"><article class="card" id="reseller">
-  <div class="media-wrap"><img class="media" src="/assets/img/es/reseller-es-card.jpg" alt="Vista previa de Control de Inventario y Ganancias para Revendedores 2026 con datos de ejemplo" loading="lazy" width="600" height="600"></div>
+  <div class="media-wrap"><video class="media" src="/assets/video/es/reseller-es.mp4" poster="/assets/img/es/reseller-es-card.jpg" muted loop playsinline preload="none" aria-label="Vista previa de 14 segundos de Control de Inventario y Ganancias para Revendedores 2026 con datos de ejemplo"></video><span class="tag">Video</span></div>
   <div class="body">
     <h3>Control de Inventario y Ganancias para Revendedores 2026</h3><!--also--><p class="also">También en: <a href="/#reseller" hreflang="en" lang="en">inglés (EE. UU.)</a></p><!--/also-->
     <p class="blurb">Sepa su ganancia real en cada artículo que revende, después de comisiones de plataformas, envío y lo que pagó por él.</p>
@@ -281,7 +280,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
     <div class="buy"><span class="price">$12.99</span><span class="btns"><a class="btn" href="https://payhip.com/b/ojxBV" target="_blank" rel="noopener">Comprar</a><a class="btn ghost small" href="https://www.etsy.com/listing/4633532858" target="_blank" rel="noopener">Etsy</a></span></div>
   </div>
 </article></div></div></section><section class="sec" id="g3"><div class="wrap"><h2>Impuestos, millaje y freelance</h2><div class="grid"><article class="card" id="tax">
-  <div class="media-wrap"><img class="media" src="/assets/img/es/tax-es-card.jpg" alt="Vista previa de Control de Impuestos para Trabajadores por Cuenta Propia con datos de ejemplo" loading="lazy" width="600" height="600"></div>
+  <div class="media-wrap"><video class="media" src="/assets/video/es/tax-es.mp4" poster="/assets/img/es/tax-es-card.jpg" muted loop playsinline preload="none" aria-label="Vista previa de 14 segundos de Control de Impuestos para Trabajadores por Cuenta Propia con datos de ejemplo"></video><span class="tag">Video</span></div>
   <div class="body">
     <h3>Control de Impuestos para Trabajadores por Cuenta Propia</h3><!--also--><p class="also">También en: <a href="/#tax" hreflang="en" lang="en">inglés (EE. UU.)</a> · <a href="/ca/#tax" hreflang="en-CA" lang="en-CA">Canadá (inglés)</a> · <a href="/fr/#tax" hreflang="fr-CA" lang="fr-CA">Canadá (francés)</a></p><!--/also-->
     <p class="blurb">Sepa cuánto apartar, cuánto vence cada trimestre y qué puede deducir. Para negocios extra, freelancers y trabajo 1099.</p>
@@ -329,5 +328,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 const lb=document.getElementById('lb'), li=document.getElementById('lbimg');
 document.querySelectorAll('.thumb').forEach(b=>b.addEventListener('click',()=>{li.src=b.dataset.full;lb.showModal();}));
 lb.addEventListener('click',e=>{if(e.target===lb)lb.close();});
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target; if(e.isIntersecting){v.play().catch(()=>{});} else v.pause();}),{threshold:.4});
+document.querySelectorAll('video.media').forEach(v=>io.observe(v));
 </script>
 </body></html>

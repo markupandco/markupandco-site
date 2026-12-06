@@ -99,7 +99,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
   <div class="cta"><a class="btn" href="#g0">Voir les modèles</a><a class="btn ghost" href="/ca/" hreflang="en-CA" lang="en-CA">English edition (Canada)</a></div>
 </div></section>
 <section class="sec" id="g0"><div class="wrap"><h2>Impôts et kilométrage</h2><div class="grid"><article class="card" id="tax">
-  <div class="media-wrap"><img class="media" src="/assets/img/ca/tax-fr-card.jpg" alt="Aperçu du Suivi fiscal du travailleur autonome – Québec et Canada (2026-2027) avec données d’exemple" loading="lazy" width="600" height="600"></div>
+  <div class="media-wrap"><video class="media" src="/assets/video/ca/tax-fr.mp4" poster="/assets/img/ca/tax-fr-card.jpg" muted loop playsinline preload="none" aria-label="Aperçu de 14 secondes de Suivi fiscal du travailleur autonome – Québec et Canada (2026-2027) avec données d’exemple"></video><span class="tag">Vidéo</span></div>
   <div class="body">
     <h3>Suivi fiscal du travailleur autonome – Québec et Canada (2026-2027)</h3><!--also--><p class="also">Aussi en : <a href="/#tax" hreflang="en" lang="en">anglais (É.-U.)</a> · <a href="/es/#tax" hreflang="es" lang="es">espagnol</a> · <a href="/ca/#tax" hreflang="en-CA" lang="en-CA">Canada (anglais)</a></p><!--/also-->
     <p class="blurb">Sachez combien mettre de côté pour l&#x27;impôt, quels sont vos acomptes provisionnels et ce qui va dans votre T2125 et votre TP-80. Conçu pour les travailleurs autonomes, pigistes et petites entreprises du Québec, et valable partout au Canada.</p>
@@ -131,5 +131,7 @@ dialog button{background:var(--navy);color:#fff;border:none;border-radius:999px;
 const lb=document.getElementById('lb'), li=document.getElementById('lbimg');
 document.querySelectorAll('.thumb').forEach(b=>b.addEventListener('click',()=>{li.src=b.dataset.full;lb.showModal();}));
 lb.addEventListener('click',e=>{if(e.target===lb)lb.close();});
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target; if(e.isIntersecting){v.play().catch(()=>{});} else v.pause();}),{threshold:.4});
+document.querySelectorAll('video.media').forEach(v=>io.observe(v));
 </script>
 </body></html>
